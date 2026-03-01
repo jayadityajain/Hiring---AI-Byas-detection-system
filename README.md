@@ -79,7 +79,13 @@ Interpretation:
 
 
 ---
+##Author
 
+Jay Aditya Jain
+B.Tech – Computer Science Engineering
+GitHub: https://github.com/jayadityajain
+
+LinkedIn: https://www.linkedin.com/in/jay-aditya-jain/
 ## Installation
 
 ```bash
@@ -130,10 +136,3 @@ Responsible AI evaluation
 
 Fairness benchmarking research
 
-Author
-
-Jay Aditya Jain
-B.Tech – Computer Science Engineering
-GitHub: https://github.com/jayadityajain
-
-LinkedIn: https://www.linkedin.com/in/jay-aditya-jain/
